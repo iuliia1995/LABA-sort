@@ -1,0 +1,15 @@
+D:\C# начало калькулятор\Лабараторная\06.12.25\main\main\bin\Debug\net8.0\main.exe
+D:\C# начало калькулятор\Лабараторная\06.12.25\main\main\bin\Debug\net8.0\main.deps.json
+D:\C# начало калькулятор\Лабараторная\06.12.25\main\main\bin\Debug\net8.0\main.runtimeconfig.json
+D:\C# начало калькулятор\Лабараторная\06.12.25\main\main\bin\Debug\net8.0\main.dll
+D:\C# начало калькулятор\Лабараторная\06.12.25\main\main\bin\Debug\net8.0\main.pdb
+D:\C# начало калькулятор\Лабараторная\06.12.25\main\main\obj\Debug\net8.0\main.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# начало калькулятор\Лабараторная\06.12.25\main\main\obj\Debug\net8.0\main.AssemblyInfoInputs.cache
+D:\C# начало калькулятор\Лабараторная\06.12.25\main\main\obj\Debug\net8.0\main.AssemblyInfo.cs
+D:\C# начало калькулятор\Лабараторная\06.12.25\main\main\obj\Debug\net8.0\main.csproj.CoreCompileInputs.cache
+D:\C# начало калькулятор\Лабараторная\06.12.25\main\main\obj\Debug\net8.0\main.sourcelink.json
+D:\C# начало калькулятор\Лабараторная\06.12.25\main\main\obj\Debug\net8.0\main.dll
+D:\C# начало калькулятор\Лабараторная\06.12.25\main\main\obj\Debug\net8.0\refint\main.dll
+D:\C# начало калькулятор\Лабараторная\06.12.25\main\main\obj\Debug\net8.0\main.pdb
+D:\C# начало калькулятор\Лабараторная\06.12.25\main\main\obj\Debug\net8.0\main.genruntimeconfig.cache
+D:\C# начало калькулятор\Лабараторная\06.12.25\main\main\obj\Debug\net8.0\ref\main.dll
